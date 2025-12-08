@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Under the Hood - Reserved Blog</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <nav>
+        <a href="index.html" class="nav-brand"><span>R</span> Reserved</a>
+        <ul>
+            <li><a href="index.html">Home</a></li>
+            <li><a href="about.html">About Us</a></li>
+            <li><a href="blog.html">Blog</a></li>
+            <li><a href="support.html">Support</a></li>
+            <li><a href="careers.html">Careers</a></li>
+            <li><a href="business-plan.html">Business Plan</a></li>
+            <li><a href="store.html">Demo Store</a></li>
+        </ul>
+    </nav>
+
+    <div class="post-hero"
+        style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=1600&q=80');">
+        <div class="post-hero-overlay"></div>
+        <div class="post-hero-content">
+            <span class="category-tag">Engineering</span>
+            <h1 style="font-size: 3rem; margin-bottom: 1rem;">Under the Hood: The Tech Stack Powering Reserved</h1>
+            <p>By John Smith • Dec 08, 2025</p>
+        </div>
+    </div>
+
+    <main class="container">
+        <div class="post-layout">
+            <article class="post-body">
+                <p>How does Reserved sync a guest's dietary preference from their phone to the kitchen display in
+                    milliseconds? It starts with our <strong>Unified Cloud Architecture</strong>.</p>
+
+                <p>Unlike legacy systems that rely on local servers in the restaurant basement, Reserved uses a
+                    <strong>SaaS (Software as a Service)</strong> model hosted on AWS. We utilize <strong>RESTful
+                        APIs</strong> to bridge the gap between the restaurant's existing POS (like Toast or Square) and
+                    our diner app.</p>
+
+                <h3>Neural Networks in Action</h3>
+                <p>Inspired by industry leaders like Yelp, we employ <strong>Neural Networks</strong> to analyze dining
+                    patterns. When a guest searches for "dinner," our algorithm doesn't just look for open tables; it
+                    analyzes image quality, review sentiment, and past wait-time data to rank the most relevant results.
+                    This ensures that high-quality venues get the visibility they deserve without spending a fortune on
+                    ads.</p>
+            </article>
+
+            <aside class="post-sidebar">
+                <div class="sidebar-widget">
+                    <h4>Subscribe to Newsletter</h4>
+                    <p>Get the latest hospitality insights delivered to your inbox.</p>
+                    <input type="email" placeholder="Your email address" style="margin-bottom: 0.5rem;">
+                    <button class="btn" style="width: 100%;">Subscribe</button>
+                </div>
+
+                <div class="sidebar-widget">
+                    <h4>Popular Posts</h4>
+                    <ul style="list-style: none;">
+                        <li style="margin-bottom: 0.5rem;"><a href="blog-lean-startup.html"
+                                style="text-decoration: none; color: var(--text-primary);">The Lean Path to Reserved</a>
+                        </li>
+                        <li style="margin-bottom: 0.5rem;"><a href="blog-future-tech.html"
+                                style="text-decoration: none; color: var(--text-primary);">What's Next: AI Seating</a>
+                        </li>
+                    </ul>
+                </div>
+
+                <div class="sidebar-widget" style="text-align: center; background: var(--accent); color: white;">
+                    <h4 style="border-color: white;">Partner with Reserved</h4>
+                    <p style="color: rgba(255,255,255,0.9);">Ready to transform your venue?</p>
+                    <a href="store.html" class="btn" style="background: white; color: var(--accent); width: 100%;">Get
+                        Started</a>
+                </div>
+            </aside>
+        </div>
+    </main>
+
+    <footer>
+        <p>&copy; 2025 Reserved. All rights reserved.</p>
+    </footer>
+</body>
+
+</html>

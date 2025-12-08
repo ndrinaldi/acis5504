@@ -6,10 +6,64 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reserved - Careers</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .job-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2rem;
+            margin-bottom: 2rem;
+            background: white;
+            transition: transform 0.2s;
+        }
+
+        .job-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 5px 15px rgba(0, 0, 0, 0.05);
+        }
+
+        .job-title {
+            font-size: 1.5rem;
+            color: var(--text-primary);
+            margin-bottom: 0.5rem;
+        }
+
+        .job-meta {
+            display: flex;
+            gap: 1.5rem;
+            color: var(--text-secondary);
+            font-size: 0.9rem;
+            margin-bottom: 1.5rem;
+            flex-wrap: wrap;
+        }
+
+        .job-section {
+            margin-bottom: 1rem;
+        }
+
+        .job-section h4 {
+            font-size: 1rem;
+            margin-bottom: 0.5rem;
+            color: var(--accent);
+        }
+
+        .benefits-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+
+        .benefit-item {
+            background: #f8f9fa;
+            padding: 1.5rem;
+            border-radius: 8px;
+        }
+    </style>
 </head>
 
 <body>
     <nav>
+        <a href="index.html" class="nav-brand"><span>R</span> Reserved</a>
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Us</a></li>
@@ -17,63 +71,159 @@
             <li><a href="support.html">Support</a></li>
             <li><a href="careers.html">Careers</a></li>
             <li><a href="business-plan.html">Business Plan</a></li>
-            <li><a href="store.html">Store</a></li>
+            <li><a href="store.html">Demo Store</a></li>
         </ul>
     </nav>
 
     <main class="container">
-        <h1>Career Opportunities</h1>
+        <header style="text-align: center; margin-bottom: 4rem;">
+            <h1>Join the Team</h1>
+            <p style="font-size: 1.2rem; color: var(--text-secondary); max-width: 800px; margin: 1rem auto;">
+                At Reserved, we believe great people build great products. We’re searching for driven, creative
+                individuals who want to make a real difference in how restaurants connect with their guests. If you’re
+                excited about innovation and love working in a collaborative, fast-moving environment, we welcome you to
+                join us!
+            </p>
+        </header>
 
         <section>
-            <h2>Benefits</h2>
-            <ul>
-                <li>Competitive salary and equity package</li>
-                <li>Comprehensive health, dental, and vision insurance</li>
-                <li>Flexible work-from-home policy</li>
-                <li>Annual learning and development stipend</li>
-            </ul>
+            <h2 style="margin-bottom: 2rem;">Open Positions</h2>
+
+            <!-- Job 1 -->
+            <div class="job-card">
+                <h3 class="job-title">Product Manager – Restaurant Experience Platform</h3>
+                <div class="job-meta">
+                    <span>Timeline: Immediate (0–2 months)</span>
+                    <span>Salary: $110,000 – $150,000</span>
+                </div>
+                <div class="job-section">
+                    <h4>Job Description</h4>
+                    <p>Reserved is seeking a Product Manager to lead the development of our unified
+                        reservations–POS–guest engagement platform. This role will own the product roadmap, define
+                        feature requirements, collaborate with engineering/design, and ensure our solution delivers
+                        measurable value to restaurants, cafés, and hospitality partners.</p>
+                </div>
+                <div class="job-section">
+                    <h4>Experience Requirements</h4>
+                    <ul style="padding-left: 1.5rem;">
+                        <li>3–5 years of product management experience, ideally in SaaS, hospitality tech, POS, or
+                            consumer-facing apps</li>
+                        <li>Experience writing product requirement documents, user stories, and leading scrum teams</li>
+                        <li>Strong analytical, customer-research, and prioritization skills</li>
+                        <li>Experience running beta programs or customer pilots preferred</li>
+                    </ul>
+                </div>
+                <button class="btn">Apply Now</button>
+            </div>
+
+            <!-- Job 2 -->
+            <div class="job-card">
+                <h3 class="job-title">Full-Stack Software Engineer (React / Node / Python)</h3>
+                <div class="job-meta">
+                    <span>Timeline: Immediate (0–3 months)</span>
+                    <span>Salary: $120,000 – $165,000</span>
+                </div>
+                <div class="job-section">
+                    <h4>Job Description</h4>
+                    <p>We are looking for a Full-Stack Engineer to build the core features of Reserved’s integrated
+                        reservation and POS platform. Responsibilities include developing APIs, building responsive UI
+                        components, integrating with third-party payment systems, and ensuring scalable backend
+                        architecture.</p>
+                </div>
+                <div class="job-section">
+                    <h4>Experience Requirements</h4>
+                    <ul style="padding-left: 1.5rem;">
+                        <li>3–7 years of full-stack development experience</li>
+                        <li>Proficiency in React, Node.js, or Python</li>
+                        <li>Experience with cloud environments (AWS/GCP/Azure)</li>
+                        <li>Familiarity with POS, payment systems, or real-time booking systems is a plus</li>
+                        <li>Strong background in unit testing, automation, and CI/CD</li>
+                    </ul>
+                </div>
+                <button class="btn">Apply Now</button>
+            </div>
+
+            <!-- Job 3 -->
+            <div class="job-card">
+                <h3 class="job-title">Customer Success Manager – Hospitality Partners</h3>
+                <div class="job-meta">
+                    <span>Timeline: 3 Months</span>
+                    <span>Salary: $65,000 – $90,000 + bonus</span>
+                </div>
+                <div class="job-section">
+                    <h4>Job Description</h4>
+                    <p>Reserved is seeking a Customer Success Manager (CSM) to onboard restaurants, ensure successful
+                        adoption of our platform, and provide ongoing training and support. The CSM will act as the
+                        primary liaison between clients and the product team to improve customer engagement and
+                        retention.</p>
+                </div>
+                <div class="job-section">
+                    <h4>Experience Requirements</h4>
+                    <ul style="padding-left: 1.5rem;">
+                        <li>2–4 years of customer success, account management, or hospitality operations experience</li>
+                        <li>Knowledge of restaurant operations, POS tools, or reservation platforms</li>
+                        <li>Strong communication and relationship-building skills</li>
+                        <li>Ability to train clients and interpret customer feedback</li>
+                    </ul>
+                </div>
+                <button class="btn">Apply Now</button>
+            </div>
+
+            <!-- Job 4 -->
+            <div class="job-card">
+                <h3 class="job-title">Marketing Manager – Growth & Partnerships</h3>
+                <div class="job-meta">
+                    <span>Timeline: 6–12 Months</span>
+                    <span>Salary: $80,000 – $115,000</span>
+                </div>
+                <div class="job-section">
+                    <h4>Job Description</h4>
+                    <p>Reserved is looking for a Marketing Manager to drive brand awareness, build digital campaigns,
+                        create strategic partnerships, and help scale customer acquisition. This role will lead
+                        go-to-market messaging, manage content strategy, and coordinate events and partnerships with
+                        restaurant associations.</p>
+                </div>
+                <div class="job-section">
+                    <h4>Experience Requirements</h4>
+                    <ul style="padding-left: 1.5rem;">
+                        <li>4–6 years of digital marketing, growth marketing, or B2B SaaS marketing</li>
+                        <li>Experience managing paid ads, social, email, and landing pages</li>
+                        <li>Comfort with analytics tools (Google Analytics, HubSpot, Mixpanel, etc.)</li>
+                        <li>Experience in restaurant tech or hospitality marketing is a plus</li>
+                    </ul>
+                </div>
+                <button class="btn">Apply Now</button>
+            </div>
         </section>
 
-        <section>
-            <h2>Open Positions</h2>
-
-            <div style="margin-bottom: 2rem;">
-                <h3>Senior Full Stack Engineer</h3>
-                <p><strong>Description:</strong> Lead the development of our core reservation platform. Architect
-                    scalable solutions and mentor junior engineers.</p>
-                <p><strong>Experience:</strong> 5+ years of experience with React, Node.js, and cloud infrastructure.
-                </p>
-                <p><strong>Timeline:</strong> Immediate. We need to scale our engineering team to meet current product
-                    roadmap goals.</p>
-                <p><strong>Salary Range:</strong> $140,000 - $180,000</p>
-            </div>
-
-            <div style="margin-bottom: 2rem;">
-                <h3>Product Designer</h3>
-                <p><strong>Description:</strong> Design intuitive and beautiful user interfaces for our web and mobile
-                    applications.</p>
-                <p><strong>Experience:</strong> 3+ years of product design experience. Portfolio required.</p>
-                <p><strong>Timeline:</strong> 3 months. Needed for the next major UI overhaul scheduled for Q3.</p>
-                <p><strong>Salary Range:</strong> $100,000 - $130,000</p>
-            </div>
-
-            <div style="margin-bottom: 2rem;">
-                <h3>Sales Development Representative</h3>
-                <p><strong>Description:</strong> Generate new business opportunities by prospecting and qualifying
-                    leads.</p>
-                <p><strong>Experience:</strong> 1-2 years of sales experience, preferably in SaaS.</p>
-                <p><strong>Timeline:</strong> Immediate. To support our aggressive growth targets for this year.</p>
-                <p><strong>Salary Range:</strong> $60,000 - $80,000 + Commission</p>
-            </div>
-
-            <div style="margin-bottom: 2rem;">
-                <h3>Data Scientist</h3>
-                <p><strong>Description:</strong> Build machine learning models to predict dining trends and optimize
-                    venue operations.</p>
-                <p><strong>Experience:</strong> PhD or Masters in Computer Science, Statistics, or related field.</p>
-                <p><strong>Timeline:</strong> 3 years. This role is part of our long-term strategy to introduce AI
-                    features once we have sufficient data.</p>
-                <p><strong>Salary Range:</strong> $150,000 - $200,000</p>
+        <section
+            style="margin-top: 4rem; background: #fff; padding: 2rem; border-radius: 8px; border: 1px solid var(--border-color);">
+            <h2 style="text-align: center; margin-bottom: 2rem;">Benefits of Working at Reserved</h2>
+            <div class="benefits-grid">
+                <div class="benefit-item">
+                    <h4 style="color: var(--accent); margin-bottom: 0.5rem;">Equity + Competitive Salary</h4>
+                    <p>Grow with us as we scale.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4 style="color: var(--accent); margin-bottom: 0.5rem;">Remote-Friendly</h4>
+                    <p>Flexible culture built on trust, not timecards.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4 style="color: var(--accent); margin-bottom: 0.5rem;">Fast Career Growth</h4>
+                    <p>High-ownership, zero-bureaucracy environment.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4 style="color: var(--accent); margin-bottom: 0.5rem;">Learning Stipend</h4>
+                    <p>For courses, tools, and anything that levels you up.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4 style="color: var(--accent); margin-bottom: 0.5rem;">Unlimited PTO</h4>
+                    <p>Plus built-in recharge days.</p>
+                </div>
+                <div class="benefit-item">
+                    <h4 style="color: var(--accent); margin-bottom: 0.5rem;">Restaurant Perks</h4>
+                    <p>Early access to new partner experiences.</p>
+                </div>
             </div>
         </section>
     </main>

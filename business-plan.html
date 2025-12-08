@@ -6,10 +6,68 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reserved - Business Plan</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .plan-section {
+            margin-bottom: 4rem;
+        }
+
+        .plan-section h2 {
+            border-bottom: 2px solid var(--accent);
+            padding-bottom: 0.5rem;
+            margin-bottom: 1.5rem;
+            display: inline-block;
+        }
+
+        .pricing-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .pricing-card {
+            border: 1px solid var(--border-color);
+            border-radius: 8px;
+            padding: 2rem;
+            text-align: center;
+            background: #f9f9f9;
+        }
+
+        .price {
+            font-size: 2rem;
+            font-weight: bold;
+            color: var(--accent);
+            margin: 1rem 0;
+        }
+
+        .financial-table {
+            width: 100%;
+            border-collapse: collapse;
+            margin-top: 2rem;
+            font-size: 0.9rem;
+        }
+
+        .financial-table th,
+        .financial-table td {
+            border: 1px solid var(--border-color);
+            padding: 0.75rem;
+            text-align: left;
+        }
+
+        .financial-table th {
+            background-color: #f1f1f1;
+            font-weight: bold;
+        }
+
+        .financial-table tr:nth-child(even) {
+            background-color: #f9f9f9;
+        }
+    </style>
 </head>
 
 <body>
     <nav>
+        <a href="index.html" class="nav-brand"><span>R</span> Reserved</a>
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Us</a></li>
@@ -17,47 +75,246 @@
             <li><a href="support.html">Support</a></li>
             <li><a href="careers.html">Careers</a></li>
             <li><a href="business-plan.html">Business Plan</a></li>
-            <li><a href="store.html">Store</a></li>
+            <li><a href="store.html">Demo Store</a></li>
         </ul>
     </nav>
 
     <main class="container">
-        <h1>Business Plan</h1>
+        <header style="text-align: center; margin-bottom: 4rem;">
+            <h1>Business Plan</h1>
+            <p style="color: var(--text-secondary);">Strategic Roadmap & Financial Projections</p>
+        </header>
 
-        <section>
+        <section class="plan-section">
             <h2>Product/Service</h2>
-            <p><strong>Problem:</strong> Hospitality venues struggle with fragmented systems for reservations, POS, and
-                guest management, leading to operational inefficiencies and poor guest experiences.</p>
-            <p><strong>Solution:</strong> Reserved offers an all-in-one platform that unifies these functions. Our
-                cloud-based solution is easy to use, scalable, and provides actionable insights.</p>
-            <p><strong>Pricing:</strong> SaaS model with three tiers: Basic ($99/mo), Pro ($199/mo), and Enterprise
-                (Custom).</p>
+            <p>The Reserved is a service-based SaaS product that streamlines restaurant operations while enhancing the
+                customer journey. We provide both the product (software platform) and service (customer support,
+                onboarding, analytics, integrations).</p>
+
+            <h3 style="margin-top: 1.5rem;">Problem/Solution</h3>
+            <p><strong>Problem:</strong> Restaurants often juggle multiple platforms (reservations, POS, loyalty apps,
+                reviews) that don’t sync well, leading to inefficiencies, higher costs, and lost customer loyalty.</p>
+            <p><strong>Solution:</strong> The Reserved provides a unified, all-in-one platform that reduces costs,
+                increases efficiency, and creates better guest experiences.</p>
+
+            <h3 style="margin-top: 1.5rem;">Pricing</h3>
+            <div class="pricing-grid">
+                <div class="pricing-card">
+                    <h3>STARTER TIER</h3>
+                    <div class="price">$99/Month</div>
+                    <p>Full reservations features + POS + basic analytics</p>
+                </div>
+                <div class="pricing-card"
+                    style="border-color: var(--accent); background: white; transform: scale(1.05);">
+                    <h3 style="color: var(--accent);">PRO TIER</h3>
+                    <div class="price">$199/Month</div>
+                    <p>STARTER TIER + Advanced loyalty, analytics, unlimited staff accounts</p>
+                </div>
+                <div class="pricing-card">
+                    <h3>ENTERPRISE TIER</h3>
+                    <div class="price">Custom</div>
+                    <p>PRO TIER + Multi-location, white-labeling, API integrations</p>
+                </div>
+            </div>
         </section>
 
-        <section>
+        <section class="plan-section">
             <h2>Marketing Plan</h2>
-            <p><strong>Target Customer:</strong> Independent restaurants, boutique hotels, and upscale lounges in urban
-                centers.</p>
-            <p><strong>Competitors:</strong> OpenTable, Resy, Toast.</p>
-            <p><strong>Positioning:</strong> The only platform that truly integrates the guest journey from discovery to
-                payment, focusing on "hospitality first" technology.</p>
+            <h3>Target Primary Customer (Restaurants, Bars etc.)</h3>
+            <ul style="margin-bottom: 1.5rem;">
+                <li><strong>Direct Sales:</strong> Cold outreach + warm intros from POS resellers, local chef/investor
+                    networks.</li>
+                <li><strong>Partnerships:</strong> Integrate or co-market with existing POS or reservation only
+                    providers.</li>
+            </ul>
+
+            <h3>Secondary Customer (Diners)</h3>
+            <ul>
+                <li>Offer promotions (i.e. bonus points, free drinks, or discount vouchers) to users for greater market
+                    share.</li>
+                <li>Offer extra promotion when invite their network (Work or School).</li>
+            </ul>
         </section>
 
-        <section>
+        <section class="plan-section">
             <h2>Operations</h2>
-            <p><strong>Production:</strong> Software development is done in-house using agile methodologies. Hosted on
-                AWS for reliability.</p>
-            <p><strong>Quality:</strong> Rigorous automated testing and manual QA processes. 99.9% uptime SLA.</p>
-            <p><strong>Suppliers:</strong> Key technology partners include AWS (hosting), Stripe (payments), and Twilio
-                (communications).</p>
+            <p>Reserved’s operations are structured to support rapid product development, reliable performance, and
+                seamless customer adoption. Our production processes follow an Agile development framework with two-week
+                sprints, enabling fast iteration, continuous feature releases, and close collaboration across
+                engineering, product, and design. The platform is built on a secure, scalable cloud infrastructure
+                capable of supporting real-time restaurant activity.</p>
+
+            <p style="margin-top: 1rem;">Quality management is embedded into every stage of development through
+                automated testing, performance monitoring, staged deployments, and structured bug-resolution workflows.
+                These processes ensure high uptime (99.9% availability), stable system performance, and a consistently
+                smooth experience for our hospitality partners.</p>
+
+            <p style="margin-top: 1rem;">Although Reserved is a software platform, our inventory and suppliers consist
+                of key technology partners rather than physical goods. We rely on cloud providers, payment processors,
+                SMS/email communication services, and optional hardware vendors such as tablets manufacturers. All
+                integrations are managed through service-level agreements and strict security standards, including
+                encryption and PCI compliance.</p>
+
+            <p style="margin-top: 1rem;">Customer onboarding and support complete our operational model. Restaurants
+                receive guided setup, training, and data migration to ensure quick adoption, with ongoing Customer
+                Success support via chat, email, and scheduled check-ins. Internally, workflows are managed through
+                Slack, Notion, GitHub, and Jira, with KPIs such as uptime, ticket resolution time, and onboarding
+                duration guiding operational decisions. As Reserved scales, our cloud infrastructure and roadmap allow
+                us to expand efficiently while maintaining reliability and service quality.</p>
         </section>
 
-        <section>
+        <section class="plan-section">
             <h2>Financials</h2>
-            <p><strong>Start-up Expenses:</strong> $500,000 initial seed funding allocated to product development (60%),
-                marketing (20%), and legal/admin (20%).</p>
-            <p><strong>Financial Plan:</strong> Projected to reach break-even by month 18. Revenue target of $2M ARR by
-                end of Year 2.</p>
+            <p>Reserved’s financial model is designed to support sustainable growth while minimizing upfront costs
+                through efficient product development and cloud-based infrastructure. As a SaaS platform, our primary
+                expenses in the early stage are related to software development, legal formation, and initial marketing
+                to acquire pilot restaurants. Revenue will be generated primarily through monthly subscription fees,
+                optional premium add-ons, and potential transaction-based revenue from POS integrations. The financial
+                plan focuses on disciplined spending during the MVP phase, aggressive but strategic customer
+                acquisition, and achieving profitability as recurring revenue scales.</p>
+
+            <h3>Start-up Expenses</h3>
+            <table class="financial-table">
+                <thead>
+                    <tr>
+                        <th>Category</th>
+                        <th>Description</th>
+                        <th>Estimated Cost</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Product Development</td>
+                        <td>Engineering, UX/UI design, testing tools, hosting setup</td>
+                        <td>$XXX</td>
+                    </tr>
+                    <tr>
+                        <td>Technology & Tools</td>
+                        <td>Dev tools, cloud services, API integrations (SMS, payments)</td>
+                        <td>$XXX</td>
+                    </tr>
+                    <tr>
+                        <td>Business Formation</td>
+                        <td>Legal fees, incorporation, contracts, insurance</td>
+                        <td>$XXX</td>
+                    </tr>
+                    <tr>
+                        <td>Marketing & Branding</td>
+                        <td>Website, branding assets, initial advertising</td>
+                        <td>$XXX</td>
+                    </tr>
+                    <tr>
+                        <td>Operations & Equipment</td>
+                        <td>Laptops, test hardware (printers/tablets), software licenses</td>
+                        <td>$XXX</td>
+                    </tr>
+                    <tr>
+                        <td>Customer Success Setup</td>
+                        <td>Onboarding materials, support tools, documentation</td>
+                        <td>$XXX</td>
+                    </tr>
+                    <tr style="font-weight: bold; background-color: #e9ecef;">
+                        <td>Total Start-Up Costs</td>
+                        <td></td>
+                        <td>$XXX</td>
+                    </tr>
+                </tbody>
+            </table>
+
+            <h3 style="margin-top: 2rem;">Projected Income Statement (3 Years)</h3>
+            <table class="financial-table">
+                <thead>
+                    <tr>
+                        <th>Income Statement</th>
+                        <th>Year 1</th>
+                        <th>Year 2</th>
+                        <th>Year 3</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td>Revenue</td>
+                        <td>$XXX</td>
+                        <td>$XXX</td>
+                        <td>$XXX</td>
+                    </tr>
+                    <tr>
+                        <td>Cost of Goods Sold (COGS)</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                    </tr>
+                    <tr style="font-weight: bold;">
+                        <td>Gross Profit</td>
+                        <td>$XXX</td>
+                        <td>$XXX</td>
+                        <td>$XXX</td>
+                    </tr>
+                    <tr>
+                        <td colspan="4" style="background-color: #f8f9fa; font-weight: bold;">Operating Expenses</td>
+                    </tr>
+                    <tr>
+                        <td>- Research & Development</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                    </tr>
+                    <tr>
+                        <td>- Sales & Marketing</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                    </tr>
+                    <tr>
+                        <td>- Customer Support</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                    </tr>
+                    <tr>
+                        <td>- General & Administrative</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                    </tr>
+                    <tr style="font-weight: bold;">
+                        <td>Total Operating Expenses</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                    </tr>
+                    <tr style="font-weight: bold; background-color: #e9ecef;">
+                        <td>Operating Income (EBIT)</td>
+                        <td>$XXX</td>
+                        <td>$XXX</td>
+                        <td>$XXX</td>
+                    </tr>
+                    <tr>
+                        <td>Other Income / Expenses</td>
+                        <td>$XXX</td>
+                        <td>$XXX</td>
+                        <td>$XXX</td>
+                    </tr>
+                    <tr>
+                        <td>Net Income Before Taxes</td>
+                        <td>$XXX</td>
+                        <td>$XXX</td>
+                        <td>$XXX</td>
+                    </tr>
+                    <tr>
+                        <td>Income Taxes</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                        <td>($XXX)</td>
+                    </tr>
+                    <tr style="font-weight: bold; background-color: var(--accent); color: white;">
+                        <td>Net Income</td>
+                        <td>$XXX</td>
+                        <td>$XXX</td>
+                        <td>$XXX</td>
+                    </tr>
+                </tbody>
+            </table>
         </section>
     </main>
 

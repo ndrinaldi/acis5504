@@ -6,10 +6,59 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Reserved - About Us</title>
     <link rel="stylesheet" href="style.css">
+    <style>
+        .advisor-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 2rem;
+            margin-top: 2rem;
+        }
+
+        .advisor-card {
+            border: 1px solid var(--border-color);
+            padding: 1.5rem;
+            border-radius: 8px;
+            background: #f9f9f9;
+        }
+
+        .advisor-role {
+            color: var(--accent);
+            font-weight: bold;
+            margin-bottom: 0.5rem;
+            display: block;
+        }
+
+        .partner-logos {
+            display: flex;
+            gap: 2rem;
+            justify-content: center;
+            align-items: center;
+            flex-wrap: wrap;
+            margin-top: 2rem;
+        }
+
+        .partner-box {
+            border: 1px solid var(--border-color);
+            padding: 1rem 2rem;
+            border-radius: 8px;
+            font-weight: bold;
+            color: #555;
+        }
+
+        .merchant-form {
+            max-width: 600px;
+            margin: 0 auto;
+            background: #f8f9fa;
+            padding: 2rem;
+            border-radius: 8px;
+            border: 1px solid var(--border-color);
+        }
+    </style>
 </head>
 
 <body>
     <nav>
+        <a href="index.html" class="nav-brand"><span>R</span> Reserved</a>
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Us</a></li>
@@ -17,50 +66,106 @@
             <li><a href="support.html">Support</a></li>
             <li><a href="careers.html">Careers</a></li>
             <li><a href="business-plan.html">Business Plan</a></li>
-            <li><a href="store.html">Store</a></li>
+            <li><a href="store.html">Demo Store</a></li>
         </ul>
     </nav>
 
     <main class="container">
-        <h1>About Us</h1>
+        <header style="text-align: center; margin-bottom: 3rem;">
+            <h1>About Us</h1>
+        </header>
 
         <section>
-            <h2>The Company</h2>
-            <p>Reserved’s mission is to revolutionize the hospitality industry by providing a seamless, integrated
-                platform that empowers venues to deliver exceptional guest experiences. Our culture is built on
-                innovation, customer-centricity, and a passion for hospitality.</p>
-        </section>
+            <h2>Mission & Vision</h2>
+            <div
+                style="background: var(--reserved-blue); color: white; padding: 2rem; border-radius: 8px; margin-bottom: 2rem;">
+                <h3 style="color: white; margin-bottom: 1rem;">Our Mission</h3>
+                <p style="font-size: 1.2rem; margin-bottom: 2rem;">RESVRD’s mission is to simplify hospitality
+                    operations and delight every guest — from restaurants to hotels and events — by delivering a single
+                    platform that unifies reservations, payments, loyalty, and guest intelligence.</p>
 
-        <section>
-            <h2>The Team</h2>
-            <ul>
-                <li><strong>Jane Doe, CEO:</strong> 15 years in hospitality management. Former GM of 5-star hotels.</li>
-                <li><strong>John Smith, CTO:</strong> Ex-Google engineer with a focus on scalable cloud architecture.
-                </li>
-                <li><strong>Emily Davis, Head of Product:</strong> Expert in UX/UI design for consumer apps.</li>
-                <li><strong>Michael Brown, Head of Sales:</strong> 10 years of experience in SaaS sales to enterprise
-                    clients.</li>
-            </ul>
+                <h3 style="color: white; margin-bottom: 1rem;">Our Vision</h3>
+                <p style="font-size: 1.2rem;">To be the operating system of hospitality worldwide, powering seamless
+                    guest experiences and efficient operations.</p>
+            </div>
         </section>
 
         <section>
             <h2>Advisors</h2>
-            <ul>
-                <li><strong>Dr. Robert Chen:</strong> Professor of Hospitality Management at Cornell University. Advises
-                    on industry trends and strategy.</li>
-                <li><strong>Sarah Johnson:</strong> Former VP of Operations at OpenTable. Advises on product market fit
-                    and scaling operations.</li>
-            </ul>
+            <p>Our team is guided by industry veterans who ensure we solve real problems for real merchants.</p>
+            <div class="advisor-grid">
+                <div class="advisor-card">
+                    <span class="advisor-role">Industry Advisor (Restaurant Ops)</span>
+                    <h3>Sarah Jenkins</h3>
+                    <p>Former VP of Operations at Darden Restaurants (15 years). Provides domain expertise on table-turn
+                        best practices and merchant onboarding.</p>
+                </div>
+                <div class="advisor-card">
+                    <span class="advisor-role">Technical Advisor (SaaS)</span>
+                    <h3>David Chen</h3>
+                    <p>Former CTO at a Series B SaaS startup. Guides our cloud architecture, microservices strategy, and
+                        PCI compliance.</p>
+                </div>
+                <div class="advisor-card">
+                    <span class="advisor-role">Payments & Partnerships</span>
+                    <h3>Michael Ross</h3>
+                    <p>Former Head of Partnerships at Stripe. Helps negotiate POS integrations and advises on
+                        transaction fee structures.</p>
+                </div>
+                <div class="advisor-card">
+                    <span class="advisor-role">Growth & Marketing</span>
+                    <h3>Emily White</h3>
+                    <p>Former Head of Growth at Yelp. Advises on go-to-market strategies and local merchant acquisition
+                        channels.</p>
+                </div>
+            </div>
         </section>
 
         <section>
-            <h2>Partners</h2>
-            <ul>
-                <li><strong>Toast POS:</strong> Integration partner. Required to sync reservation data with
-                    point-of-sale systems for real-time table management.</li>
-                <li><strong>Stripe:</strong> Payment processing partner. Required to handle secure transactions for our
-                    e-commerce and reservation deposits.</li>
-            </ul>
+            <h2>Strategic Partners</h2>
+            <p>We partner with leading financial institutions to offer exclusive dining perks to our users.</p>
+            <div class="partner-logos">
+                <div class="partner-box">American Express</div>
+                <div class="partner-box">Chase Sapphire Reserve</div>
+            </div>
+            <p style="text-align: center; margin-top: 1rem; font-size: 0.9rem; color: var(--text-secondary);">
+                Partnerships enable us to offer valuable dining credits and exclusive reservation access to premium
+                cardholders.</p>
+        </section>
+
+        <section>
+            <h2 style="text-align: center;">Become a Merchant</h2>
+            <p style="text-align: center; margin-bottom: 2rem;">Ready to upgrade your operations? Join the Reserved
+                network.</p>
+
+            <div class="merchant-form">
+                <div class="form-group">
+                    <label>Business Name</label>
+                    <input type="text" placeholder="e.g. The Golden Spoon">
+                </div>
+                <div class="form-group">
+                    <label>Contact Name</label>
+                    <input type="text" placeholder="Your Name">
+                </div>
+                <div class="form-row">
+                    <div class="form-group" style="flex: 1;">
+                        <label>City</label>
+                        <input type="text" placeholder="New York, NY">
+                    </div>
+                    <div class="form-group" style="flex: 1;">
+                        <label>Est. Covers/Week</label>
+                        <select>
+                            <option>Under 500</option>
+                            <option>500 - 1,000</option>
+                            <option>1,000+</option>
+                        </select>
+                    </div>
+                </div>
+                <button class="btn" style="width: 100%;">Submit Inquiry</button>
+                <p style="text-align: center; margin-top: 1rem; font-size: 0.9rem;">
+                    Looking for technical integration? <a href="#" style="color: var(--accent);">Partner with us</a>
+                </p>
+            </div>
         </section>
     </main>
 

@@ -10,6 +10,7 @@
 
 <body>
     <nav>
+        <a href="index.html" class="nav-brand"><span>R</span> Reserved</a>
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Us</a></li>
@@ -17,38 +18,74 @@
             <li><a href="support.html">Support</a></li>
             <li><a href="careers.html">Careers</a></li>
             <li><a href="business-plan.html">Business Plan</a></li>
-            <li><a href="store.html">Store</a></li>
+            <li><a href="store.html">Demo Store</a></li>
         </ul>
     </nav>
 
     <main class="container">
-        <h1>Support</h1>
+        <div class="support-search">
+            <h1>How can we help you?</h1>
+            <input type="text" class="search-input" placeholder="Search for answers...">
+        </div>
 
         <section>
-            <h2>Frequently Asked Questions (FAQ)</h2>
-            <p><strong>Q: How do I sign up my restaurant?</strong><br>
-                A: Click the "Sign Up" button on the home page or contact our sales team.</p>
-            <p><strong>Q: Is there a monthly fee?</strong><br>
-                A: Yes, we offer tiered subscription plans based on your venue size.</p>
-            <p><strong>Q: Can I cancel anytime?</strong><br>
-                A: Yes, subscriptions are month-to-month with no long-term contracts.</p>
+            <h2 style="text-align: center; margin-bottom: 2rem;">Frequently Asked Questions</h2>
+            <div class="faq-accordion">
+                <details>
+                    <summary>How does Reserved integrate with my existing POS?</summary>
+                    <p>We currently support direct API integration with major providers like Toast and Square. For older
+                        legacy systems, we provide a "stand-alone" tablet mode that functions independently.</p>
+                </details>
+                <details>
+                    <summary>What happens if my restaurant loses internet connection?</summary>
+                    <p>Reserved has an "Offline Mode." All reservations are stored locally on your device and will
+                        auto-sync with the cloud once the connection is restored. You never lose a booking.</p>
+                </details>
+                <details>
+                    <summary>Is there a setup fee?</summary>
+                    <p>No. We believe in the SaaS model. You pay a simple monthly subscription (starting at $99/mo) with
+                        no hidden implementation fees.</p>
+                </details>
+                <details>
+                    <summary>How accurate are the wait time predictions?</summary>
+                    <p>Our Neural Network algorithm improves over time. After about 2 weeks of data collection at your
+                        specific venue, wait time accuracy typically reaches 95%.</p>
+                </details>
+            </div>
         </section>
 
-        <section>
-            <h2>Terms and Conditions</h2>
-            <p><strong>DISCLAIMER:</strong> This website is a fictitious site created for an educational assignment. No
-                actual products or services are being offered. Any resemblance to real businesses is coincidental.</p>
-            <p>By accessing this website, you agree to be bound by these web site Terms and Conditions of Use, all
-                applicable laws and regulations, and agree that you are responsible for compliance with any applicable
-                local laws.</p>
+        <section class="contact-grid">
+            <div class="contact-card">
+                <h3>Live Chat</h3>
+                <p>Chat with our support team in real-time.</p>
+                <button class="btn-outline">Start Chat</button>
+            </div>
+            <div class="contact-card">
+                <h3>Email Support</h3>
+                <p>Get a response within 24 hours.</p>
+                <button class="btn-outline">Email Us</button>
+            </div>
+            <div class="contact-card">
+                <h3>Developer Docs</h3>
+                <p>API references and integration guides.</p>
+                <button class="btn-outline">View Docs</button>
+            </div>
         </section>
 
-        <section>
-            <h2>Privacy Policy</h2>
-            <p>Your privacy is important to us. It is Reserved's policy to respect your privacy regarding any
-                information we may collect while operating our website. We only ask for personal information when we
-                truly need it to provide a service to you. We collect it by fair and lawful means, with your knowledge
-                and consent.</p>
+        <section style="margin-top: 4rem; border-top: 1px solid var(--border-color); padding-top: 2rem;">
+            <h2>Legal Disclaimers</h2>
+            <div style="margin-bottom: 2rem;">
+                <h3>Terms and Conditions</h3>
+                <p>This website is a student project for BIT 5594. All products, services, and company names are
+                    fictitious and intended solely for educational purposes. No actual financial transactions will be
+                    processed.</p>
+            </div>
+            <div>
+                <h3>Privacy Policy</h3>
+                <p>Reserved respects your privacy. We collect basic usage data to improve our "Neural Network"
+                    algorithms. We do not sell your personal data to third-party advertisers. For a full copy of our
+                    data retention policy, please contact compliance@reserved-student-project.com.</p>
+            </div>
         </section>
     </main>
 

@@ -10,6 +10,7 @@
 
 <body>
     <nav>
+        <a href="index.html" class="nav-brand"><span>R</span> Reserved</a>
         <ul>
             <li><a href="index.html">Home</a></li>
             <li><a href="about.html">About Us</a></li>
@@ -17,42 +18,69 @@
             <li><a href="support.html">Support</a></li>
             <li><a href="careers.html">Careers</a></li>
             <li><a href="business-plan.html">Business Plan</a></li>
-            <li><a href="store.html">Store</a></li>
+            <li><a href="store.html">Demo Store</a></li>
         </ul>
     </nav>
 
     <main class="container">
-        <h1>Blog</h1>
+        <header style="text-align: center; margin-bottom: 3rem;">
+            <h1>Reserved Insights</h1>
+            <p style="color: var(--text-secondary);">Technology, Strategy, and the Future of Hospitality</p>
+        </header>
 
-        <section>
-            <h2>Applying The Lean Startup to Reserved</h2>
-            <p>We are utilizing the "Build-Measure-Learn" feedback loop from The Lean Startup. By releasing a Minimum
-                Viable Product (MVP) of our reservation system early, we can gather real feedback from restaurant owners
-                and diners. This allows us to validate our assumptions about what features are most critical before
-                investing heavily in development. We are also using "Split Testing" to optimize our checkout flow.</p>
-        </section>
+        <div class="blog-grid">
+            <!-- Blog Post 1 -->
+            <article class="blog-card">
+                <div class="blog-card-image"
+                    style="background-image: url('https://images.unsplash.com/photo-1556761175-5973dc0f32e7?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="blog-card-content">
+                    <span class="category-tag">Business Strategy</span>
+                    <h3>The Lean Path to Reserved</h3>
+                    <p>How we used the Lean Startup Methodology to validate our vision and pivot to success.</p>
+                    <a href="blog-lean-startup.html" class="read-more">Read More &rarr;</a>
+                </div>
+            </article>
 
-        <section>
-            <h2>Technology Stack for Our E-commerce Solution</h2>
-            <p>Our product uses a MERN stack (MongoDB, Express, React, Node.js). We chose React for the frontend to
-                create a dynamic, responsive user interface that feels like a native app. Node.js allows us to handle
-                high concurrency for real-time reservation updates. MongoDB stores our flexible document-based data for
-                venue profiles and menus.</p>
-        </section>
+            <!-- Blog Post 2 -->
+            <article class="blog-card">
+                <div class="blog-card-image"
+                    style="background-image: url('https://images.unsplash.com/photo-1518770660439-4636190af475?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="blog-card-content">
+                    <span class="category-tag">Engineering</span>
+                    <h3>Under the Hood: Tech Stack</h3>
+                    <p>A deep dive into the Unified Cloud Architecture and Neural Networks powering Reserved.</p>
+                    <a href="blog-tech-stack.html" class="read-more">Read More &rarr;</a>
+                </div>
+            </article>
 
-        <section>
-            <h2>Future Technology Integration</h2>
-            <p>We are planning to incorporate Machine Learning (ML) algorithms to predict dining trends and suggest
-                personalized reservation times to users. Additionally, we are exploring IoT integration to connect with
-                smart kitchen display systems for better order flow management.</p>
-        </section>
+            <!-- Blog Post 3 -->
+            <article class="blog-card">
+                <div class="blog-card-image"
+                    style="background-image: url('https://images.unsplash.com/photo-1485827404703-89b55fcc595e?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="blog-card-content">
+                    <span class="category-tag">Innovation</span>
+                    <h3>What’s Next: AI Seating</h3>
+                    <p>Predictive Seating Optimization and IoT integration for the future of Smart Hospitality.</p>
+                    <a href="blog-future-tech.html" class="read-more">Read More &rarr;</a>
+                </div>
+            </article>
 
-        <section>
-            <h2>Plugin Research: WooCommerce for WordPress</h2>
-            <p>If we were building on WordPress, the WooCommerce plugin would be essential. It provides a comprehensive
-                e-commerce platform with inventory management, secure payments, and shipping integration out of the box.
-                This would significantly reduce our development time for the store component of our business.</p>
-        </section>
+            <!-- Blog Post 4 -->
+            <article class="blog-card">
+                <div class="blog-card-image"
+                    style="background-image: url('https://images.unsplash.com/photo-1563013544-824ae1b704d3?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80');">
+                </div>
+                <div class="blog-card-content">
+                    <span class="category-tag">Development</span>
+                    <h3>Enhancing E-Commerce</h3>
+                    <p>Why we chose WooCommerce Subscriptions to handle our B2B recurring billing.</p>
+                    <a href="blog-woocommerce.html" class="read-more">Read More &rarr;</a>
+                </div>
+            </article>
+        </div>
     </main>
 
     <footer>
