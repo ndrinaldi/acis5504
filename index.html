@@ -83,22 +83,28 @@
     </nav>
 
     <main class="container">
-        <header style="text-align: center; margin-bottom: 4rem;">
-            <h1 style="font-size: 3.5rem; margin-bottom: 1rem;">Reserved</h1>
-            <p style="font-size: 1.5rem; color: var(--text-secondary); max-width: 800px; margin: 0 auto 2rem;">The
+        <header
+            style="text-align: center; margin-bottom: 4rem; background-image: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('images/bar-scene.png'); background-size: cover; background-position: center; padding: 6rem 2rem; border-radius: 12px; color: white;">
+            <h1 style="font-size: 3.5rem; margin-bottom: 1rem; color: white;">Reserved</h1>
+            <p style="font-size: 1.5rem; color: rgba(255,255,255,0.9); max-width: 800px; margin: 0 auto 2rem;">The
                 Operating System for Hospitality.</p>
             <div style="display: flex; gap: 1rem; justify-content: center;">
-                <a href="#overview" class="btn-outline">Learn More</a>
+                <a href="#overview" class="btn btn-outline" style="border-color: white; color: white;">Learn More</a>
                 <a href="store.html" class="btn">Sign Up</a>
             </div>
         </header>
 
-        <section id="overview">
-            <h2>Overview</h2>
-            <p style="font-size: 1.1rem; max-width: 800px; margin: 0 auto;">RESVRD is a B2B2C SaaS platform built for
-                restaurants, bars, hotels and event spaces. Our platform combines reservation management, POS
-                integration, loyalty programs, review and feedback tools, and merchant analytics into one product —
-                reducing operational friction and increasing guest lifetime value.</p>
+        <section id="overview"
+            style="display: grid; grid-template-columns: 1fr 1fr; gap: 3rem; align-items: center; margin-bottom: 4rem;">
+            <div>
+                <h2>Overview</h2>
+                <p style="font-size: 1.1rem;">Reserved is a B2B2C SaaS platform built for restaurants, bars, hotels and
+                    event spaces. Our platform combines reservation management, POS integration, loyalty programs,
+                    review and feedback tools, and merchant analytics into one product — reducing operational friction
+                    and increasing guest lifetime value.</p>
+            </div>
+            <img src="images/dining-overhead.png" alt="Dining Experience"
+                style="width: 100%; border-radius: 12px; box-shadow: 0 10px 30px rgba(0,0,0,0.1);">
         </section>
 
         <section id="how-it-works">
@@ -108,7 +114,7 @@
             <!-- Dashboard Visual Placeholder -->
             <div class="dashboard-preview">
                 <div class="dash-header">
-                    <span>RESVRD Merchant Dashboard</span>
+                    <span>Reserved Merchant Dashboard</span>
                     <span>Live Status: <span style="color: #28a745;">● Online</span></span>
                 </div>
                 <div class="dash-stats">
@@ -142,6 +148,17 @@
                         <span>ETA: 7:45 PM</span>
                         <span style="color: #ffc107;">Waiting (30m)</span>
                     </div>
+                </div>
+
+                <div
+                    style="display: flex; gap: 1rem; justify-content: center; padding-top: 2rem; margin-top: 1rem; border-top: 1px solid #333;">
+                    <button class="btn btn-green">Schedule A Demo</button>
+                    <button class="btn btn-dark-outline">
+                        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M8 5v14l11-7z" />
+                        </svg>
+                        Watch Overview Video
+                    </button>
                 </div>
             </div>
         </section>
