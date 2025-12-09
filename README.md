@@ -11,4 +11,4 @@ This repository contains a simple landing page to demonstrate how to set up GitH
 5.  **Branch**: Select `main` (or `master`) as the branch and `/ (root)` as the folder.
 6.  **Save**: Click **Save**.
 
-Your site will be live at `https://<username>.github.io/acis5504/` in a few minutes!
+Your site will be live at `https://<username>.github.io/reserved/` in a few minutes!
